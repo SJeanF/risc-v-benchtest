@@ -13,7 +13,6 @@ module register_file(
   
   initial begin
     for (i = 0; i < 32; i = i + 1) regs[i] = 0;
-    regs[2] = 32'd1023;  // colocando o sp para o ultimo endereço da memoria de dados
   end
   
   assign w_1 = regs[a_1];
